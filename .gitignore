@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Tooling, if a build step or local server is ever added
+node_modules/
+dist/
+*.log
+
+# Local secrets
+.env
+.env.*
+!.env.example
